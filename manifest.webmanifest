@@ -1,0 +1,17 @@
+{
+  "name": "基礎課程線上刷題",
+  "short_name": "基礎刷題",
+  "description": "基礎課程（115 學年上學期）練習與模擬測驗",
+  "lang": "zh-Hant",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1f4d3c",
+  "theme_color": "#1f4d3c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
